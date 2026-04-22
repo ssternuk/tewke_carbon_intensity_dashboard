@@ -1,0 +1,17 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    prefer_relative_imports: true
+    always_use_package_imports: false
+    prefer_single_quotes: true
+    avoid_print: true
+    prefer_final_locals: true
+    prefer_final_fields: true          
+    unnecessary_this: true             
+    avoid_unnecessary_containers: true 
+    sized_box_for_whitespace: true     
+    always_declare_return_types: true  
+    avoid_dynamic_calls: true          
