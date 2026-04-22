@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import '../../../../app/injection_container.dart' as di;
+import '../../app/injection_container.dart' as di;
 import '../cubit/carbon_intensity_cubit.dart';
 import '../widgets/carbon_intensity_body.dart';
 

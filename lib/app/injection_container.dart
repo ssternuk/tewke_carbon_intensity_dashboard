@@ -1,10 +1,10 @@
 import 'package:get_it/get_it.dart';
 import 'package:http/http.dart' as http;
 
-import '../features/carbon_intensity/data/datasources/carbon_intensity_data_source.dart';
-import '../features/carbon_intensity/data/repositories/carbon_intensity_repository_impl.dart';
-import '../features/carbon_intensity/domain/repositories/carbon_intensity_repository.dart';
-import '../features/carbon_intensity/presentation/cubit/carbon_intensity_cubit.dart';
+import '../data/datasources/carbon_intensity_data_source.dart';
+import '../data/repositories/carbon_intensity_repository_impl.dart';
+import '../domain/repositories/carbon_intensity_repository.dart';
+import '../presentation/cubit/carbon_intensity_cubit.dart';
 
 final getIt = GetIt.instance;
 

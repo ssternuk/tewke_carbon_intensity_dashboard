@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'features/carbon_intensity/presentation/screens/dashboard_screen.dart';
+import 'presentation/screens/dashboard_screen.dart';
 import 'app/injection_container.dart' as di;
 
 void main() {

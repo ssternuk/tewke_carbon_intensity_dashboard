@@ -1,5 +1,5 @@
-import '/features/carbon_intensity/presentation/widgets/carbon_intensity_live.dart';
-import '/features/carbon_intensity/presentation/widgets/carbon_intensity_today.dart';
+import 'carbon_intensity_live.dart';
+import 'carbon_intensity_today.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:intl/intl.dart';
